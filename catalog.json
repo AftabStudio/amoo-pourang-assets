@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "artist": "عمو پورنگ",
+  "total_tracks": 7,
+  "total_mb": 10.75,
+  "genres": [
+    {
+      "id": "classic",
+      "title": "ترانه‌های خاطره‌انگیز عمو پورنگ",
+      "count": 1
+    },
+    {
+      "id": "bache_mahal",
+      "title": "بچه محل",
+      "count": 1
+    },
+    {
+      "id": "mahale",
+      "title": "محله گل و بلبل",
+      "count": 3
+    },
+    {
+      "id": "occasion",
+      "title": "تولد، عید، ورزش و مناسبتی",
+      "count": 2
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ap_022",
+      "title": "تیتراژ محله گل و بلبل",
+      "genre": "bache_mahal",
+      "audio": "bache_mahal/ap_022.mp3",
+      "text": "bache_mahal/ap_022.txt",
+      "size_kb": 1197,
+      "duration_sec": 102
+    },
+    {
+      "id": "ap_128",
+      "title": "هر کی یه کاری داره/ ترانه",
+      "genre": "classic",
+      "audio": "classic/ap_128.mp3",
+      "text": "classic/ap_128.txt",
+      "size_kb": 1791,
+      "duration_sec": 153
+    },
+    {
+      "id": "ap_181",
+      "title": "بابا ایاز و عمو پورنگ",
+      "genre": "mahale",
+      "audio": "mahale/ap_181.mp3",
+      "text": "mahale/ap_181.txt",
+      "size_kb": 2180,
+      "duration_sec": 186
+    },
+    {
+      "id": "ap_183",
+      "title": "درخت سبز شهرمون",
+      "genre": "mahale",
+      "audio": "mahale/ap_183.mp3",
+      "text": "mahale/ap_183.txt",
+      "size_kb": 1392,
+      "duration_sec": 119
+    },
+    {
+      "id": "ap_186",
+      "title": "نونوایی گل و بلبل",
+      "genre": "mahale",
+      "audio": "mahale/ap_186.mp3",
+      "text": "mahale/ap_186.txt",
+      "size_kb": 1305,
+      "duration_sec": 111
+    },
+    {
+      "id": "ap_194",
+      "title": "تولد",
+      "genre": "occasion",
+      "audio": "occasion/ap_194.mp3",
+      "text": "occasion/ap_194.txt",
+      "size_kb": 1714,
+      "duration_sec": 146
+    },
+    {
+      "id": "ap_207",
+      "title": "شعر 3 تایی عمو پورنگ با پدر و پدربزرگ",
+      "genre": "occasion",
+      "audio": "occasion/ap_207.mp3",
+      "text": "occasion/ap_207.txt",
+      "size_kb": 1431,
+      "duration_sec": 122
+    }
+  ]
+}
